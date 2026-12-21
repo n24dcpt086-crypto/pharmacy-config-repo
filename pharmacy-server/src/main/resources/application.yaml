@@ -1,0 +1,9 @@
+server:
+  port: 8086
+
+spring:
+  application:
+    name: pharmacy-service
+
+  config:
+    import: "configserver:http://localhost:8888"

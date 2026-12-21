@@ -18,6 +18,14 @@
           </set>
         </option>
       </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/pharmacy-server" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/pharmacy-server" />
+          </set>
+        </option>
+      </GradleProjectSettings>
     </option>
   </component>
 </project>
